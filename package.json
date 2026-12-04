@@ -33,13 +33,13 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^14.4.10",
     "@astrojs/react": "^7.1.9",
     "@cloudflare/puppeteer": "^2.0.1",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.119.2",
+    "@supabase/supabase-js": "^2.120.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "aws4fetch": "^1.0.20",
     "drizzle-orm": "^0.45.4",
     "papaparse": "^5.7.1",
@@ -54,7 +54,7 @@
     "@astrojs/check": "^0.9.12",
     "@emnapi/runtime": "^1.11.3",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "@types/papaparse": "^5.5.2",
     "@types/pg": "^8.23.1",
@@ -62,16 +62,16 @@
     "@types/react-dom": "^19.3.0",
     "@types/sortablejs": "^1.15.9",
     "drizzle-kit": "^0.31.11",
-    "eslint": "^10.15.0",
-    "eslint-plugin-astro": "^3.2.2",
-    "globals": "^17.14.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^17.15.0",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vite-node": "^6.0.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   },
   "overrides": {
     "@esbuild-kit/core-utils": {
